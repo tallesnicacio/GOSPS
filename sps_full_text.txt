@@ -1,0 +1,758 @@
+Stone Profit Systems (SPS) has been working alongside the
+stone and tile industry since 2002. It has been our goal to
+create easy to use web-based Enterprise Resource Planning
+(ERP) software that is capable of meeting the unique needs of
+the Industry.
+
+The stone and tile industry is unique and dynamic, and we
+
+The system is accessible anywhere there is an internet
+
+pride ourselves on being at the center of it. We understand
+
+connection, and is operable from desktops, laptops,
+
+the needs of the industry, and can deliver the tools
+
+tablets, and smart phones. There are no installations
+
+necessary for managing your business.
+
+required, and you don’t have to rely on an expensive, and
+unsecured network server in your office. With SPS all you
+
+SPS offers a comprehensive web-based enterprise
+
+need is an ordinary computer and an internet connection.
+
+management solution that provides all the features
+required to manage your stone and tile business.
+
+You can sleep sound knowing that your data is safe and
+
+Many distributors, fabricators, and manufactures alike
+
+secure on protected servers that are accessible only by
+
+already rely on SPS to optimize workflow and increase
+
+those you authorize. All data is backed up continuously
+
+productivity. Features such as stream lined process
+
+and consistently; and software updates are integrated
+
+flow charts, seamless navigation, and a sturdy database
+
+seamlessly and automatically.
+
+structure can help take your business to the next level.
+
+Introduction /
+
+01
+
+CONTENTS
+
+05
+
+Why SPS
+
+09
+
+• We Know Your Business
+
+11
+
+• Exceptional Quality
+• Best Overall Value
+
+Features
+
+29
+
+System Modules
+
+Bar-coding
+
+31
+
+Master Lists
+
+13
+
+Accounting
+
+41
+
+Purchasing
+
+15
+
+Web Based
+
+53
+
+Inventory
+
+• No 3rd Party Software Cost
+
+16
+
+Scheduling
+
+65
+
+Pre-Sales
+
+• Access Anytime, Anywhere
+
+17
+
+Security
+
+75
+
+Sales
+
+• Secure Data
+
+18
+
+Multiple Locations
+
+85
+
+Deliveries
+
+• Multiple Access Levels
+
+19
+
+Quotes & Sale Orders
+
+87
+
+Scheduling
+
+• IP Security
+
+24
+
+Customer Management
+
+89
+
+Accounting
+
+• Easy to Use
+
+26
+
+Reports
+
+106
+
+Reports
+
+• Setup and Configuration
+
+27
+
+Email & Faxing
+
+• Easy Implementation
+• Customized Configurations
+• Training
+• Research and Development
+• Support
+
+02 / Stone Profit Systems
+
+107
+
+Addon Modules
+
+139
+
+Requirements
+
+109
+
+Outward Consignment
+
+141
+
+113
+
+Inward Consignment
+
+116
+
+Customer Login
+
+119
+123
+126
+
+Mobile Module
+
+130
+
+Web site Connect
+
+149
+
+134
+
+Guest Book
+
+151
+
+Implementation
+
+137
+
+Virtual Designer
+
+152
+
+Time Line
+
+155
+
+Tech Support
+
+Server
+
+157
+
+Annual
+
+144
+
+Client Computer
+
+158
+
+Hourly
+
+146
+
+Tablets/Mobile Devices
+
+Supplier Login
+
+147
+
+Bar-code Scanners
+
+159
+
+Pricing
+
+CRM Module
+
+148
+
+Printer and Media
+
+161
+
+Pricing Factors
+
+162
+
+Option Comparison
+
+Data Migration
+
+Contents /
+
+03
+
+04 / Stone Profit Systems
+
+WHY SPS
+• We Know Your Business
+
+• Easy to Use
+
+• Exceptional Quality
+
+• Setup and Configuration
+
+• Best Overall Value
+
+• Easy Implementation
+
+• Access Anytime, Anywhere
+
+• Customized Configurations
+
+• Secure Data
+
+• Training
+
+• Multiple Access Levels
+
+• Research and Development
+
+• IP Security
+
+• Support
+
+Why SPS /
+
+05
+
+We Know Your Business.
+SPS has been meeting the needs of some of the largest distributors,
+fabricators, and manufactures in the stone industry. With our
+experience we know the best practices in the trade.
+
+Exceptional Quality
+Our leading knowledge of the industry brings relevant and
+
+SPS does not host your application and data, but helps
+
+easy to use solutions of the highest quality to stone and
+
+you find the right vendor for managing your applications’
+
+tile businesses.
+
+server. We work closely with some of the best names in
+the business such as Rackspace, The Planet, Hostway, etc.
+
+Best Overall Value
+
+Further more, with SPS you can download your data
+
+The value of SPS is demonstrated by an engaging user
+
+anytime you like to make your own backup.
+
+interface, exceptional quality, our continued commitment
+to service, and our corporate reliability and stability.
+Multiple Levels Of Access
+The administrator controls which users have access to
+Access Anytime, Anywhere
+
+what functions/modules. Users can have access to multiple
+
+If you can access the internet you can access your data.
+
+functions within the system depending on their access level
+
+That means you gain 24/7, anywhere on the planet, access
+
+and duties in the company.
+
+to your information. You will always be up to date whether
+you’re on the road, or not. This benefit alone will open new
+doors to the ways you do business, we guarantee it!
+
+IP Security log-in Access
+IP Security log-in access gives the administrator the ability
+to allow or deny access to specific users depending on their
+
+Secure Data
+
+location. Some users require access outside of the office,
+
+When it comes to protecting your company be the anti-
+
+such as managers, salesmen, and drivers. Other users can
+
+risk taker. With SPS you gain excess to some of the best
+
+be restricted to only have access when at the office.
+
+managed dedicated hosting venders in the world. You
+can rest assured knowing your data and information will
+be safe and secure. Once the system is in place, you are
+
+Easy To Use
+
+able to control possible threats against your server such
+
+All of your data is organized into user friendly modules
+
+as: disgruntled employees, data destruction, break ins,
+
+that allow you to search, review, and create transactions
+
+environmental damages, failed backups, hackers, etc. Our
+
+and data without breaking a sweat.
+
+dedicated hosting venders offer the following:
+• 128 bit data encryption on all transactions
+• Locked Server Cage with biometric access
+controls
+• Fire and flood prevention systems
+• Continuous system redundancy (Optional)
+• Daily data backup
+•Complete nightly out-of-state backup. (Optional)
+
+Why SPS /
+
+07
+
+Setup And Configuration
+
+Support
+
+Once your service order is complete, you will get access to
+
+The quality of technical support should be one of the
+
+your pre-configured system within days, not weeks. Each
+
+primary considerations when selecting an enterprise
+
+new account includes as a minimum:
+
+software system. Calls to SPS’s toll free telephone support
+lines are efficiently routed to the appropriate software or
+
+• Setup of all warehouse, showroom, shop, and factory
+
+hardware specialist for expert assistance. Support calls
+are tracked to monitor the nature of the call as well as the
+
+locations
+
+response time.
+
+• Complete set of pre-configured defaults
+• Support for static data transfer of existing
+customers, suppliers and materials
+
+SPS Remote Diagnostics reduces your support costs and
+
+• Support for dynamic data transfer of
+
+enables immediate determination of the problem and an
+effective resolution for the client.
+
+transactions and accounting components
+• Training of various departments in your
+company
+
+Easy Implementation
+To run SPS you need a Computer or tablet with
+an internet browser, and an internet connection.
+Implementation can be accomplished, on average, in less
+than half the time required by competitive solutions.
+
+Customized Configurations
+Because SPS is the most configurable solution on the
+market, you can rest assured that the system will work with
+your business the way you want it to.
+
+Training
+Prior to any formal training, SPS works with managers to
+determine the best strategies to implement and support
+employee training.
+SPS
+
+offers
+
+online
+
+web-based
+
+training
+
+with
+
+each
+
+implementation and to any new employees that join at a
+later date. We make it easy for your employees to learn the
+functionalities of the system that are required to perform
+the tasks in their job description.
+
+Research and Development
+SPS is the largest IT company working with the stone
+and tile industry, so you can be sure your investment is
+protected. We continuously update our products and
+rollout new modules. SPS conducts feedback sessions to
+collect ideas that enhance the user’s experience with the
+product and simultaneously provide SPS with more rich
+functionality.
+
+08 / Stone Profit Systems
+
+FEATURES
+Inventory Bar-coding
+
+Multiple Locations
+
+Accounting
+
+Quotes & Sale Orders
+
+Web-Based Software
+
+Customer Management
+
+Scheduling
+
+Reports & Analysis
+
+Security & User Privileges
+
+Email & Faxing
+
+Features /
+
+09
+
+Inventory Bar-Coding
+
+Stone Profit Systems, unlike any other inventory management system,
+tracks information at the slab/item level. Slabs can be tracked by
+squre footage and number of slabs. This combined with bar-code
+labels and scanners can make the daunting task of managing a
+warehouse full of individually unique products almost effortless.
+
+Inventory Search
+Search inventory by product name, SKU/product code,
+alternate name, lot number, supplier reference, bundle
+number, bar-code ID, etc.
+
+Bin Number Search
+Search products based on the bin number or the A-frame
+number that corresponds with the location in the
+warehouse.
+
+Selections for Transactions
+Select and group inventory in a virtual cart for various
+transactions such as: sale orders, holds, transfers, and
+update bin numbers.
+
+Sizes and Allowances
+Record the purchased, received, sold, and return sizes for
+each and every slab, and enter allowances for blemishes.
+SPS will calculate the price automatically.
+
+Inventory Adjustments
+Adjust inventory for broken, sold, or unwanted slabs or
+products. You can write off, revalue, reclassify, or split
+inventory.
+
+Multiple Units of Mearure and Picking Units
+Stone Profit Systems allows each product to have
+multiple or alternate units of measure, and picking units.
+
+Features - Bar-coding /
+
+11
+
+Real Time Scan
+Using the bar-code module, or a Bluetooth scanner paired
+with a tablet you can scan the inventory bar-codes and
+create any transaction or perform reconciliation live.
+
+Batch Scan
+A great tool for inventory reconciliation, a batch scanner
+will allow you to scan all of the slabs/products at once
+and process them in the system by uploading the scans
+from the scanner to a computer when finished scanning.
+
+Bar-code Symbologies
+SPS works with various barcode Symbologies such as
+Code39, Code 39 Extended, Code 128, etc.
+
+Bar-Code Labels
+Label formats can be setup for different product
+types, and the information shown on each label can be
+configured.
+
+Cycle Counts
+Perform cycle counts by bin number or product. Our
+cycle count tool can make periodic counting easier.
+
+Inventory Reconciliation
+Inventory reconciliation sessions can be made so all the
+inventory can be scanned by multiple bar-code scanning
+teams, allowing them to combine their work and resulting
+in a report of missing products/slabs.
+
+12
+
+/ Stone Profit Systems
+
+Accounting
+
+Stone Profit Systems has its own accounting module, making it easy on
+everyone by having everything in one place. Manage both accounts receivable
+and payable, along with your general ledger and financial statements. We have
+the tools to keep you on top of your finances.
+
+Default Link Accounts
+The default accounts to be affected for different
+transactions can be setup under default link accounts.
+This allows the system to automatically adjust the general
+ledger as transactions are completed.
+
+Accounts Receivable Management
+View AR detail reports, AR summary, and AR flowchart
+showing all the different steps of the AR cycle.
+
+Accounts Payable Management
+View AP detail reports, AP summary and AP flowchart
+showing all the different steps of the AP cycle from POs
+to receiving inventory to supplier and vendor payments.
+
+Journal Entries
+Enter journal entries by selecting accounts from your
+chart of accounts and specifying the customer or vendor
+if needed. This tool will help you stay up to date with all
+your journal entries.
+
+Bank Reconciliation
+Make sure the system is in sync with your bank
+statements by selecting the cleared payments with the
+bank reconciliation tools.
+
+Features - Accounting /
+
+13
+
+Reverse Entries and Periodic Journals
+Ability to reverse a previously entered journal entry as
+well as periodic journals where a duplicate journal entry
+is made.
+
+Non Inventory Vendor Management
+Enter vendor bills and make payments on those bills. SPS
+keeps you organized by separating your vendors and
+inventory suppliers.
+
+Receive Deposits
+Receive deposits for sale orders before they are invoiced.
+Each deposit is entered as a credit for the customer on
+the specific sale order.
+
+Customer Payments
+Have the ability to manage payments received from
+customers, and to split payments for the customer to pay
+in increments.
+
+Payments & Checks
+Make payments to inventory suppliers, non-inventory
+vendors, and customers; also apply payments to inventory
+purchases, bills and customer credit memos. The system
+can print checks in various check formats.
+
+14 / Stone Profit Systems
+
+Web-Based Software
+
+No installations required! Web-based applications are the ultimate
+way to take advantage of today’s technology, and to enhance your
+organization’s productivity & efficiency. Web-based applications
+give you an opportunity to access your business information from
+anywhere in the world at anytime. It also facilitates you to save time &
+money, and improve the interactivity with your customers.
+
+Mobility
+Being web based, it is possible to use the system on
+tablets and laptops with no additional installations. Also
+available is a cell phone module that allows the use of the
+system on your smart phone. This makes SPS easy to use
+while you’re on the go.
+
+Security
+With SPS you can be mobile and secure. The system is
+password protected, so only your employees can access
+the information. There can also be IP address securities
+in place to prevent unknown computers from even
+accessing the log in page. In addition to the external
+security, there are user rights, privileges, and user logs
+that make internal security easy to maintain.
+
+Features - Web Based /
+
+15
+
+Scheduling
+
+Whether you are a distributor scheduling deliveries, or a fabricator scheduling
+installs or templates, Stone Profit Systems can help. Depending on what your
+company does, SPS comes equipped to handle your scheduling needs.
+
+Delivery Calendar
+Plan and view all the deliveries in the area. With a click
+you can easily access details for each delivery.
+
+Delivery Routes
+With the use of delivery zones it is easy to map out
+multiple deliveries to various customers. After selecting
+the deliveries that will go out on a truck the system
+will map out the best route for your driver to take, and
+produce a packing list that shows the products in the
+order they should be loaded.
+
+Job Scheduling
+Schedule a resource, machine, truck or a template/install
+team to a job on a particular date or time. Limits can also
+be setup for each team or truck so you never over book.
+
+Field Calendar and Shop Calendar
+Two calendars are setup depending on the type of task
+needed for the job. The field calendar to show all your
+template and install appointments and the shop calendar
+for tasks such as digitizing, cutting, CNC machine work,
+polishing, etc.
+
+16 / Stone Profit Systems
+
+Security & User Privileges
+
+Not only is the system password protected for all your
+users, but it also offers internal security by limiting access
+to some users and granting permissions to others. This will
+help keep everyone on task and in the right place.
+
+User Groups
+Sort system users into user groups based on their access
+privileges and job description. Access can be restricted
+or granted to view information, edit information, and/or
+perform specific functionalities.
+
+Passwords
+Setup and reset passwords for each user. Character
+requirements or count restrictions can also be setup.
+
+Session Time
+Track every user’s login session. The time and the IP
+address of the computer they used is recorded on every
+log in.
+
+Access Rights
+Allocate more than 200 user access privileges to view
+or make changes to various information throughout the
+system.
+
+Features - Scheduling / Security /
+
+17
+
+Multiple Locations
+
+Stone Profit Systems can be setup to manage one or many locations.
+It’s simple to track the progress of all your locations from one system.
+
+Multiple Locations
+We have built in the ability to manage and control
+multiple locations including: warehouses, showrooms,
+shops, factories, and more.
+
+Parent Locations
+Set a parent location for each customer to better manage
+(Content truncated due to size limit. Use page ranges or line ranges to read remaining content)

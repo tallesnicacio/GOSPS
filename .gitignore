@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Archives (não versionamos os ZIPs grandes)
+*.zip
+*.tar.gz
+
+# PDFs grandes
+SPSFeatures.pdf
+
+# Node modules (se adicionar projeto Node.js no futuro)
+node_modules/
