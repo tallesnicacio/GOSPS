@@ -36,3 +36,55 @@ SPSFeatures.pdf
 
 # Node modules (se adicionar projeto Node.js no futuro)
 node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database data
+kb_data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker volumes
+postgres_data/
+redis_data/
+elasticsearch_data/
+rabbitmq_data/
+
+# Application data
+logs/
+uploads/
+*.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Mac
+.DS_Store
+
+# ChromaDB
+chroma_db/
+
+# Backup files
+*.bak
+*.backup
+backup*.sql
