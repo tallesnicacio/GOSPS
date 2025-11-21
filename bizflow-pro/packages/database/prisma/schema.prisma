@@ -1,0 +1,136 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Organization {
+  id        String   @id @default(uuid())
+  name      String
+  slug      String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  users     User[]
+  products  Product[]
+  bundles   Bundle[]
+  slabs     Slab[]
+  customers Customer[]
+  orders    Order[]
+}
+
+model User {
+  id             String       @id @default(uuid())
+  email          String       @unique
+  password       String
+  name           String?
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id])
+  role           Role         @default(MEMBER)
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+}
+
+enum Role {
+  OWNER
+  ADMIN
+  MEMBER
+}
+
+model Product {
+  id             String       @id @default(uuid())
+  name           String
+  description    String?
+  materialType   String? // e.g., Marble, Granite, Quartzite
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id])
+  bundles        Bundle[]
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+}
+
+model Bundle {
+  id             String       @id @default(uuid())
+  blockNumber    String
+  supplier       String?
+  productId      String
+  product        Product      @relation(fields: [productId], references: [id])
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id])
+  slabs          Slab[]
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+}
+
+model Slab {
+  id             String       @id @default(uuid())
+  bundleId       String
+  bundle         Bundle       @relation(fields: [bundleId], references: [id])
+  length         Float
+  width          Float
+  thickness      Float
+  netArea        Float
+  grossArea      Float
+  status         SlabStatus   @default(AVAILABLE)
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id])
+  orderItem      OrderItem?
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+}
+
+enum SlabStatus {
+  AVAILABLE
+  SOLD
+  RESERVED
+  DAMAGED
+}
+
+model Customer {
+  id             String       @id @default(uuid())
+  name           String
+  email          String?
+  phone          String?
+  address        String?
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id])
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+  orders         Order[]
+}
+
+model Order {
+  id             String       @id @default(uuid())
+  customerId     String
+  customer       Customer     @relation(fields: [customerId], references: [id])
+  total          Float
+  status         OrderStatus  @default(PENDING)
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id])
+  items          OrderItem[]
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+}
+
+model OrderItem {
+  id        String   @id @default(uuid())
+  orderId   String
+  order     Order    @relation(fields: [orderId], references: [id])
+  slabId    String   @unique
+  slab      Slab     @relation(fields: [slabId], references: [id])
+  price     Float
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  COMPLETED
+  CANCELLED
+}
